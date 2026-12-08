@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A developer blog article.">
+    <title>Article | Developer Blog</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js" defer></script>
+    <script src="../assets/js/article.js" defer data-site-root=".."></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-name" href="../index.html">Developer Blog</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Blog</a>
+      </nav>
+    </header>
+    <main class="container article-container">
+      <a class="back-link" href="index.html">← All articles</a>
+      <article id="article" aria-live="polite">
+        <p class="status-message">Loading article…</p>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>© <span data-current-year></span> Your Name</p>
+    </footer>
+  </body>
+</html>

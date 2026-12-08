@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Notes and articles from a developer.">
+    <title>Developer Blog</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/blog.js" defer data-site-root="."></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-name" href="index.html">Developer Blog</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="blog/index.html">Blog</a>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="intro">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Your Name</h1>
+        <p>A developer sharing what I learn, how I apply it, and useful notes from the journey.</p>
+      </section>
+      <section aria-labelledby="recent-heading">
+        <div class="section-heading">
+          <h2 id="recent-heading">Recently published</h2>
+          <a href="blog/index.html">All articles <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="post-list" id="recent-posts" aria-live="polite">
+          <li class="status-message">Loading articles…</li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© <span data-current-year></span> Your Name</p>
+    </footer>
+  </body>
+</html>
